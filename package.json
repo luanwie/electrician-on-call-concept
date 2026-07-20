@@ -1,0 +1,12 @@
+{
+  "name": "electrician-on-call-concept",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/site.test.mjs",
+    "check": "npm test && npm run build",
+    "serve": "python -m http.server 4173 -d dist"
+  }
+}
